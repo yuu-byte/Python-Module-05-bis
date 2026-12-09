@@ -22,6 +22,7 @@ def main() -> None:
         print("SUCCESS: You are working in an isolated environment!")
         print("Safe to install reagents without affecting")
         print("the global system.")
+        print()
         print("Reagent installation path:")
         for path in site_packages_paths:
             print(path)
