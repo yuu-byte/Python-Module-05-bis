@@ -33,6 +33,10 @@ def main() -> None:
         print(f"Current Python: {python_path}")
         print("Virtual Environment: None detected")
         print()
+        print("Reagent installation path:")
+        for path in site_packages_paths:
+            print(path)
+        print()
         print("WARNING: You are in the global environment!")
         print("Every reagent you install here leaks into the whole system.")
         print()
